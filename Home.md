@@ -1,5 +1,10 @@
 Welcome to the ChangeName wiki!
 
+ChangeName is a single file,
+you can run at the commandline,
+to change names of eprint records
+in an EPrints repository.
+
 Typical way to run the program:
 
 `perl -CAS ChangeName.pm --lang en-GB`
